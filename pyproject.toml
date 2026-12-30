@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ecommerce-ops-autopilot"
+version = "0.1.0"
+description = "E-commerce operations automation: order risk, fulfilment routing, inventory exceptions, returns, abandoned-checkout recovery (prototype on sample data)"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+ecommerce-ops = "ecommerce_ops.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["ecommerce_ops*"]

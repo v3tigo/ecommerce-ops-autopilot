@@ -1,0 +1,56 @@
+[
+  {
+    "country": "NG",
+    "id": "WH-LAGOS",
+    "name": "Lagos Main",
+    "priority": 1,
+    "reorder_points": {
+      "SKU-HEAD": 5,
+      "SKU-MUG": 5,
+      "SKU-SERUM": 4,
+      "SKU-TEE": 5
+    },
+    "stock": {
+      "SKU-HEAD": 2,
+      "SKU-MUG": 3,
+      "SKU-SERUM": 10,
+      "SKU-TEE": 20
+    }
+  },
+  {
+    "country": "NG",
+    "id": "WH-ABUJA",
+    "name": "Abuja Depot",
+    "priority": 2,
+    "reorder_points": {
+      "SKU-HEAD": 5,
+      "SKU-MUG": 5,
+      "SKU-SERUM": 4,
+      "SKU-TEE": 5
+    },
+    "stock": {
+      "SKU-HEAD": 4,
+      "SKU-MUG": 10,
+      "SKU-SERUM": 0,
+      "SKU-TEE": 5
+    }
+  },
+  {
+    "country": "GH",
+    "id": "WH-ACCRA",
+    "name": "Accra Partner",
+    "priority": 1,
+    "reorder_points": {
+      "SKU-HEAD": 5,
+      "SKU-MUG": 5,
+      "SKU-SERUM": 4,
+      "SKU-TEE": 5
+    },
+    "stock": {
+      "SKU-HEAD": 1,
+      "SKU-MUG": 6,
+      "SKU-SERUM": 6,
+      "SKU-TEE": 8
+    }
+  }
+]
